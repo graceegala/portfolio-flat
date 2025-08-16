@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects page for an accessible portfolio draft.">
+  <title>Projects · Grace Gala</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title"><span aria-hidden="true">🧰</span> Projects</h1>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" aria-current="page">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <p class="lead">A few works-in-progress from my BATECH 189 journey.</p>
+
+    <article aria-labelledby="proj-seattle" class="project">
+      <header>
+        <h2 id="proj-seattle">Seattle Project</h2>
+      </header>
+      <figure>
+        <img src="img/project1.svg" width="640" height="360" alt="Screenshot placeholder of a city landmarks website">
+        <figcaption>Placeholder image for the Seattle landmarks site.</figcaption>
+      </figure>
+      <p>This project demonstrates semantic sections, internal anchor links, and consistent heading hierarchy.</p>
+      <ul>
+        <li><strong>Tech:</strong> HTML5, CSS</li>
+        <li><strong>Accessibility:</strong> Structured headings, descriptive link text, and labels where applicable.</li>
+      </ul>
+      <p>
+        <a class="button" href="https://graceegala.github.io/SeattleProject/" target="_blank" rel="noopener">
+          View live site
+        </a>
+      </p>
+    </article>
+
+    <article aria-labelledby="proj-practice" class="project">
+      <header>
+        <h2 id="proj-practice">HTML/CSS Practice</h2>
+      </header>
+      <figure>
+        <img src="img/project2.svg" width="640" height="360" alt="Screenshot placeholder of a styled blog layout">
+        <figcaption>Placeholder image for a simple blog layout practice.</figcaption>
+      </figure>
+      <p>An in-progress layout focusing on readable typography, spacing, and accessible link states.</p>
+      <ul>
+        <li><strong>Tech:</strong> HTML5, CSS</li>
+        <li><strong>Accessibility:</strong> Visible focus outlines, high color contrast, and logical reading order.</li>
+      </ul>
+      <p><span class="tag">Coming soon</span></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Grace Gala · <a href="index.html">Back to Home</a></p>
+    </div>
+  </footer>
+</body>
+</html>

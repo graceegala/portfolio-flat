@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Accessible two-page portfolio draft for BATECH 189.">
+  <title>Grace Gala · Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title"><span aria-hidden="true">✨</span> Grace Gala</h1>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="welcome-heading">
+      <div class="hero-grid">
+        <div>
+          <h2 id="welcome-heading">Hi, I’m <span class="highlight">Grace</span>.</h2>
+          <p>I’m a BAS Digital Marketing student learning HTML &amp; CSS. This is my <strong>accessible</strong> portfolio draft for BATECH 189 (Module 6B).</p>
+          <ul class="key-points">
+            <li>Built with <strong>semantic HTML</strong> and a clear heading structure.</li>
+            <li>Includes a <strong>skip link</strong> and visible focus states.</li>
+            <li>Images have <strong>alt text</strong>; page declares <code>lang="en"</code>.</li>
+          </ul>
+          <p><a class="button" href="projects.html">View my projects</a></p>
+        </div>
+
+        <figure class="profile-figure">
+          <img src="img/profile.svg" width="320" height="320" alt="Photo placeholder">
+          <figcaption>Photo placeholder</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Featured -->
+    <section aria-labelledby="featured-heading" class="featured">
+      <h2 id="featured-heading">Featured Work</h2>
+
+      <div class="card-grid">
+        <article class="card">
+          <figure>
+            <img src="img/project1.svg" width="480" height="270" alt="Screenshot placeholder of a city landmarks website">
+            <figcaption>Seattle Project preview (placeholder)</figcaption>
+          </figure>
+          <div class="card-body">
+            <h3>Seattle Project</h3>
+            <p>A simple multi-section site built earlier in the course with semantic HTML and internal navigation.</p>
+            <p>
+              <a class="button button-outline" href="https://graceegala.github.io/SeattleProject/" target="_blank" rel="noopener">
+                Open live site
+              </a>
+            </p>
+          </div>
+        </article>
+
+        <article class="card">
+          <figure>
+            <img src="img/project2.svg" width="480" height="270" alt="Screenshot placeholder of a styled blog layout">
+            <figcaption>Blog layout preview (placeholder)</figcaption>
+          </figure>
+          <div class="card-body">
+            <h3>HTML/CSS Practice</h3>
+            <p>An in-progress layout focusing on readable typography, spacing, and accessible link states.</p>
+            <p><a class="button button-outline" href="#" aria-disabled="true">Coming soon</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact (draft only, no email yet) -->
+    <section aria-labelledby="contact-heading" class="contact">
+      <h2 id="contact-heading">Contact</h2>
+      <!-- intentionally blank for draft -->
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Grace Gala · All rights reserved · <a href="projects.html">Projects</a></p>
+    </div>
+  </footer>
+</body>
+</html>
